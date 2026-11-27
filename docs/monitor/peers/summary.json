@@ -1,0 +1,644 @@
+{
+  "generatedAt": "2026-11-27T15:52:46.990Z",
+  "historyDays": 100,
+  "analysisDays": 14,
+  "timezone": "Asia/Shanghai",
+  "candidateDefinition": "Theme-matched provisional cohort; author histories and promotion exposure not fully verified.",
+  "method": "Observed changes in latest update timestamp; before/after snapshot net gains. Overlapping updates and large gaps excluded. Not causal and may miss multiple releases.",
+  "latest": [
+    {
+      "id": 788142,
+      "title": "本勇者才不是魔王的乖女儿",
+      "author": "失落的小男孩45",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [],
+      "sampledAt": "2026-11-27T15:51:54.770Z",
+      "collect": 127,
+      "popularity": 5891,
+      "words": 52748,
+      "lastUpdated": "2026/11/26 22:14:39"
+    },
+    {
+      "id": 788481,
+      "title": "憧憬解锁勇者战败cg的魔王大人",
+      "author": "不识人间翩鸿雁",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [],
+      "sampledAt": "2026-11-27T15:51:57.228Z",
+      "collect": 110,
+      "popularity": 5621,
+      "words": 54417,
+      "lastUpdated": "2026/11/27 22:06:45"
+    },
+    {
+      "id": 788814,
+      "title": "被姐妹们宠爱的小蜘蛛是灭世魔王",
+      "author": "邪神菠萝",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [],
+      "sampledAt": "2026-11-27T15:51:59.482Z",
+      "collect": 37,
+      "popularity": 1401,
+      "words": 54138,
+      "lastUpdated": "2026/11/27 23:30:02"
+    },
+    {
+      "id": 789022,
+      "title": "傲慢大小姐不想成为苦修圣女",
+      "author": "山曦谣",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [],
+      "sampledAt": "2026-11-27T15:52:02.168Z",
+      "collect": 33,
+      "popularity": 1321,
+      "words": 50960,
+      "lastUpdated": "2026/11/27 15:52:21"
+    },
+    {
+      "id": 788850,
+      "title": "被圣女锁死后，她以为我是白月光",
+      "author": "散落在指尖的",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [],
+      "sampledAt": "2026-11-27T15:52:07.808Z",
+      "collect": 30,
+      "popularity": 1140,
+      "words": 46592,
+      "lastUpdated": "2026/11/26 20:59:50"
+    },
+    {
+      "id": 788950,
+      "title": "转生天才魔女，却只能拯救恶女",
+      "author": "断更兽",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [],
+      "sampledAt": "2026-11-27T15:52:10.258Z",
+      "collect": 23,
+      "popularity": 1007,
+      "words": 57582,
+      "lastUpdated": "2026/11/27 22:49:58"
+    },
+    {
+      "id": 788292,
+      "title": "转生魔王系统竟要我去征服圣女",
+      "author": "星河苍穹",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [
+        {
+          "id": 789632,
+          "title": "转生成为神明的我要征服世界",
+          "status": "连载中"
+        }
+      ],
+      "sampledAt": "2026-11-27T15:52:12.696Z",
+      "collect": 17,
+      "popularity": 989,
+      "words": 53398,
+      "lastUpdated": "2026/11/22 20:21:04"
+    },
+    {
+      "id": 788670,
+      "title": "我与魔女同转生，却成为对方玩物",
+      "author": "榆柳FK",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [
+        {
+          "id": 787283,
+          "title": "异世界逃亡，勇者你佳丽我收下了",
+          "status": "连载中"
+        }
+      ],
+      "sampledAt": "2026-11-27T15:52:14.998Z",
+      "collect": 69,
+      "popularity": 2863,
+      "words": 46840,
+      "lastUpdated": "2026/11/26 22:16:28"
+    },
+    {
+      "id": 789291,
+      "title": "转生成恶役千金后，被女主盯上了",
+      "author": "咱家不怕酸要么么哒",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [
+        {
+          "id": 788229,
+          "title": "变成女孩子后，小太阳找上门了",
+          "status": "连载中"
+        }
+      ],
+      "sampledAt": "2026-11-27T15:52:17.281Z",
+      "collect": 108,
+      "popularity": 4365,
+      "words": 57000,
+      "lastUpdated": "2026/11/27 20:41:21"
+    },
+    {
+      "id": 787905,
+      "title": "明明是毁灭剧本却被屑恶血姬撕碎",
+      "author": "天堕疏影UR",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [],
+      "sampledAt": "2026-11-27T15:52:19.560Z",
+      "collect": 40,
+      "popularity": 1272,
+      "words": 46452,
+      "lastUpdated": "2026/11/27 20:13:08"
+    },
+    {
+      "id": 789546,
+      "title": "帮魔王抢教廷信仰咋还成了真圣女",
+      "author": "YUNAS",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [],
+      "sampledAt": "2026-11-27T15:52:23.389Z",
+      "collect": 7,
+      "popularity": 362,
+      "words": 48741,
+      "lastUpdated": "2026/11/23 10:57:04"
+    },
+    {
+      "id": 789812,
+      "title": "我的攻略对象是病娇圣女",
+      "author": "夜屿寻灯",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [],
+      "sampledAt": "2026-11-27T15:52:25.877Z",
+      "collect": 2,
+      "popularity": 32,
+      "words": 46490,
+      "lastUpdated": "2026/11/27 18:29:00"
+    },
+    {
+      "id": 788718,
+      "title": "转生成为猫娘戒指",
+      "author": "黑漆漆的白天",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [],
+      "sampledAt": "2026-11-27T15:52:28.893Z",
+      "collect": 50,
+      "popularity": 2355,
+      "words": 46082,
+      "lastUpdated": "2026/11/24 20:49:25"
+    },
+    {
+      "id": 788680,
+      "title": "不会拒绝的我不想被病娇少女囚爱",
+      "author": "残念的小穗",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [],
+      "sampledAt": "2026-11-27T15:52:31.596Z",
+      "collect": 155,
+      "popularity": 6531,
+      "words": 60695,
+      "lastUpdated": "2026/11/27 23:15:55"
+    },
+    {
+      "id": 788897,
+      "title": "反派魔女今天也在逃离她的魔爪",
+      "author": "星海未晞",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [],
+      "sampledAt": "2026-11-27T15:52:34.325Z",
+      "collect": 86,
+      "popularity": 3257,
+      "words": 61392,
+      "lastUpdated": "2026/11/27 21:30:02"
+    },
+    {
+      "id": 788720,
+      "title": "变成魔女，才不想在青梅面前掉马",
+      "author": "抱紧小被",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [],
+      "sampledAt": "2026-11-27T15:52:36.529Z",
+      "collect": 229,
+      "popularity": 8566,
+      "words": 44736,
+      "lastUpdated": "2026/11/27 12:30:06"
+    },
+    {
+      "id": 789162,
+      "title": "转生成猫的我是魔法少女们的玩物",
+      "author": "叶子酱今日不想码字",
+      "cohort": "reference",
+      "authorHistory": "prior_popular_work_reported",
+      "otherBooksInSnapshot": [],
+      "sampledAt": "2026-11-27T15:52:38.635Z",
+      "collect": 199,
+      "popularity": 7396,
+      "words": 53920,
+      "lastUpdated": "2026/11/27 20:30:02"
+    },
+    {
+      "id": 787735,
+      "title": "血姬玩物会被魔法少女缠上吗",
+      "author": "恐高",
+      "cohort": "reference",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [
+        {
+          "id": 780876,
+          "title": "不好，兵器娘想御主人啦！",
+          "status": "连载中"
+        }
+      ],
+      "sampledAt": "2026-11-27T15:52:40.909Z",
+      "collect": 247,
+      "popularity": 9746,
+      "words": 55889,
+      "lastUpdated": "2026/11/27 13:09:42"
+    },
+    {
+      "id": 776407,
+      "title": "我魔女，错把吸血鬼妹妹当充电宝",
+      "author": "RZYW",
+      "cohort": "reference",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [],
+      "sampledAt": "2026-11-27T15:52:43.213Z",
+      "collect": 79,
+      "popularity": 3784,
+      "words": 49803,
+      "lastUpdated": "2026/11/27 17:56:44"
+    },
+    {
+      "id": 789087,
+      "title": "影尊小姐今天也在努力变强",
+      "author": "伟大的智慧之神幻羽月",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [],
+      "sampledAt": "2026-11-27T15:52:45.489Z",
+      "collect": 23,
+      "popularity": 1120,
+      "words": 57001,
+      "lastUpdated": "2026/11/27 21:24:16"
+    }
+  ],
+  "failures": [],
+  "events": [],
+  "groups": [
+    {
+      "cohort": "candidate",
+      "hours": [
+        {
+          "hour": 0,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 1,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 2,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 3,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 4,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 5,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 6,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 7,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 8,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 9,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 10,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 11,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 12,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 13,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 14,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 15,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 16,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 17,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 18,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 19,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 20,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 21,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 22,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 23,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        }
+      ]
+    },
+    {
+      "cohort": "reference",
+      "hours": [
+        {
+          "hour": 0,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 1,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 2,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 3,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 4,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 5,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 6,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 7,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 8,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 9,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 10,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 11,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 12,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 13,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 14,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 15,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 16,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 17,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 18,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 19,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 20,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 21,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 22,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        },
+        {
+          "hour": 23,
+          "observedEvents": 0,
+          "complete3h": 0,
+          "median3h": null,
+          "mean3h": null
+        }
+      ]
+    }
+  ]
+}
