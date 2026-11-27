@@ -1,0 +1,34 @@
+name: Novel monitor
+on:
+  schedule:
+    - cron: '3,18,33,48 * * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/monitor.yml'
+      - 'tools/monitor.mjs'
+permissions:
+  contents: write
+concurrency:
+  group: sfacg-rank
+  cancel-in-progress: false
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Collect public novel statistics
+        run: node tools/monitor.mjs
+      - name: Save history
+        run: |
+          git config user.name 'sf-novel-monitor'
+          git config user.email 'sf-novel-monitor@users.noreply.github.com'
+          git add docs/monitor
+          if git diff --staged --quiet; then exit 0; fi
+          git commit -m "monitor: $(date -u +%FT%TZ)"
+          git pull --rebase
+          git push
