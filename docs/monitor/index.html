@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>SF小说数据监控</title>
+<style>
+*{box-sizing:border-box}body{font:15px/1.65 system-ui,sans-serif;background:#f4f6fa;color:#172134;max-width:1000px;margin:auto;padding:24px}h1{font-size:25px;margin:8px 0}a{color:#245ac7}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin:18px 0}.card,section{background:white;border:1px solid #e0e5ed;border-radius:12px;padding:16px;margin-bottom:16px}.card span{display:block;color:#64748b}.card b{font-size:26px}svg{width:100%;height:auto}table{width:100%;border-collapse:collapse;white-space:nowrap}th,td{padding:8px;border-bottom:1px solid #e5e7eb;text-align:right}th:first-child,td:first-child{text-align:left}small,#status{color:#64748b}.scroll{overflow:auto}
+</style></head>
+<body><h1>SF小说数据监控 · 789330</h1><a href="https://book.sfacg.com/Novel/789330/">原作品页</a> · <a href="./789330.ndjson">原始数据</a><p id="status">正在读取采样数据…</p>
+<div class="grid" id="cards"></div><section><h2>近7天收藏曲线</h2><svg id="chart" viewBox="0 0 700 210" role="img" aria-label="收藏曲线"></svg><small>使用实际采样时间；任务延迟及缺失采样不插值。北京时间 UTC+8。</small></section>
+<section><h2>最近采样</h2><div class="scroll"><table><thead><tr><th>北京时间</th><th>收藏</th><th>较上次净增</th><th>人气</th><th>字数</th><th>最近更新</th></tr></thead><tbody id="rows"></tbody></table></div><small>人气不是独立访问量；净增不代表新增收藏总人数。仅凭采样不能证明更新时间带来的因果效果。</small></section>
+<script type="module">
+const $=s=>document.querySelector(s)
+const fmt=t=>new Intl.DateTimeFormat('zh-CN',{timeZone:'Asia/Shanghai',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date(t))
+const show=v=>v==null?'—':String(v)
+function el(tag,value){const n=document.createElement(tag);n.textContent=show(value);return n}
+function svg(tag,attrs){const n=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);return n}
+try{
+ const res=await fetch('./789330.ndjson',{cache:'no-store'})
+ if(!res.ok)throw Error('尚无采样数据，或读取失败（HTTP '+res.status+'）')
+ const rows=(await res.text()).trim().split('\n').filter(Boolean).map(JSON.parse).sort((a,b)=>Date.parse(a.sampledAt)-Date.parse(b.sampledAt))
+ if(!rows.length)throw Error('暂无采样数据')
+ const latest=rows.at(-1), end=Date.parse(latest.sampledAt)
+ $('#status').textContent=latest.title+' · 最近采样 '+fmt(end)+' · 共 '+rows.length+' 次'
+ const base=rows.findLast(r=>Date.parse(r.sampledAt)<=end-86400000)
+ for(const [label,v] of [['当前收藏',latest.collect],['过去24小时附近净增',base?latest.collect-base.collect:null],['累计人气',latest.popularity],['总字数',latest.words],['本月月票',latest.tickets]]){
+ const d=el('div','');d.className='card';d.append(el('span',label),el('b',v));$('#cards').append(d)}
+ const recent=rows.filter(r=>Date.parse(r.sampledAt)>=end-7*86400000)
+ const min=Math.min(...recent.map(r=>r.collect)),max=Math.max(...recent.map(r=>r.collect)),start=Date.parse(recent[0].sampledAt)
+ const x=r=>45+(Date.parse(r.sampledAt)-start)/Math.max(1,end-start)*635
+ const y=r=>175-(r.collect-min)/Math.max(1,max-min)*145
+ const c=$('#chart')
+ for(const [v,pos] of [[min,175],[max,30]]){const t=svg('text',{x:2,y:pos+4,fill:'#64748b','font-size':12});t.textContent=v;c.append(t);c.append(svg('line',{x1:45,y1:pos,x2:680,y2:pos,stroke:'#e5e7eb'}))}
+ let segment=[]
+ const flush=()=>{if(segment.length>1)c.append(svg('polyline',{points:segment.map(r=>x(r)+','+y(r)).join(' '),fill:'none',stroke:'#245ac7','stroke-width':2.5}));segment=[]}
+ for(const r of recent){if(segment.length&&Date.parse(r.sampledAt)-Date.parse(segment.at(-1).sampledAt)>45*60000)flush();segment.push(r);c.append(svg('circle',{cx:x(r),cy:y(r),r:2.5,fill:'#245ac7'}))}flush()
+ for(const [t,px] of [[start,45],[end,680]]){const n=svg('text',{x:px,y:198,'text-anchor':px===45?'start':'end',fill:'#64748b','font-size':12});n.textContent=fmt(t);c.append(n)}
+ for(let i=rows.length-1;i>=Math.max(0,rows.length-100);i--){const r=rows[i],p=rows[i-1];const tr=el('tr','');for(const v of [fmt(r.sampledAt),r.collect,p?r.collect-p.collect:null,r.popularity,r.words,r.lastUpdated])tr.append(el('td',v));$('#rows').append(tr)}
+}catch(e){$('#status').textContent=e.message+'。请先运行 GitHub Actions 的 Novel monitor。'}
+</script></body></html>
