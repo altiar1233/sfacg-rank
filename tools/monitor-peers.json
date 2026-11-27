@@ -1,0 +1,190 @@
+{
+  "description": "Fixed comparison cohort: selected from magic fantasy 40k–65k words, title/theme screening. Candidate does not mean verified newcomer. Keep experienced reference works separate.",
+  "createdFrom": "2026-11-27 rank snapshot",
+  "peers": [
+    {
+      "id": 788142,
+      "title": "本勇者才不是魔王的乖女儿",
+      "author": "失落的小男孩45",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": []
+    },
+    {
+      "id": 788481,
+      "title": "憧憬解锁勇者战败cg的魔王大人",
+      "author": "不识人间翩鸿雁",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": []
+    },
+    {
+      "id": 788814,
+      "title": "被姐妹们宠爱的小蜘蛛是灭世魔王",
+      "author": "邪神菠萝",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": []
+    },
+    {
+      "id": 789022,
+      "title": "傲慢大小姐不想成为苦修圣女",
+      "author": "山曦谣",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": []
+    },
+    {
+      "id": 788850,
+      "title": "被圣女锁死后，她以为我是白月光",
+      "author": "散落在指尖的",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": []
+    },
+    {
+      "id": 788950,
+      "title": "转生天才魔女，却只能拯救恶女",
+      "author": "断更兽",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": []
+    },
+    {
+      "id": 788292,
+      "title": "转生魔王系统竟要我去征服圣女",
+      "author": "星河苍穹",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [
+        {
+          "id": 789632,
+          "title": "转生成为神明的我要征服世界",
+          "status": "连载中"
+        }
+      ]
+    },
+    {
+      "id": 788670,
+      "title": "我与魔女同转生，却成为对方玩物",
+      "author": "榆柳FK",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [
+        {
+          "id": 787283,
+          "title": "异世界逃亡，勇者你佳丽我收下了",
+          "status": "连载中"
+        }
+      ]
+    },
+    {
+      "id": 789291,
+      "title": "转生成恶役千金后，被女主盯上了",
+      "author": "咱家不怕酸要么么哒",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [
+        {
+          "id": 788229,
+          "title": "变成女孩子后，小太阳找上门了",
+          "status": "连载中"
+        }
+      ]
+    },
+    {
+      "id": 787905,
+      "title": "明明是毁灭剧本却被屑恶血姬撕碎",
+      "author": "天堕疏影UR",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": []
+    },
+    {
+      "id": 789546,
+      "title": "帮魔王抢教廷信仰咋还成了真圣女",
+      "author": "YUNAS",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": []
+    },
+    {
+      "id": 789812,
+      "title": "我的攻略对象是病娇圣女",
+      "author": "夜屿寻灯",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": []
+    },
+    {
+      "id": 788718,
+      "title": "转生成为猫娘戒指",
+      "author": "黑漆漆的白天",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": []
+    },
+    {
+      "id": 788680,
+      "title": "不会拒绝的我不想被病娇少女囚爱",
+      "author": "残念的小穗",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": []
+    },
+    {
+      "id": 788897,
+      "title": "反派魔女今天也在逃离她的魔爪",
+      "author": "星海未晞",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": []
+    },
+    {
+      "id": 788720,
+      "title": "变成魔女，才不想在青梅面前掉马",
+      "author": "抱紧小被",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": []
+    },
+    {
+      "id": 789162,
+      "title": "转生成猫的我是魔法少女们的玩物",
+      "author": "叶子酱今日不想码字",
+      "cohort": "reference",
+      "authorHistory": "prior_popular_work_reported",
+      "otherBooksInSnapshot": []
+    },
+    {
+      "id": 787735,
+      "title": "血姬玩物会被魔法少女缠上吗",
+      "author": "恐高",
+      "cohort": "reference",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": [
+        {
+          "id": 780876,
+          "title": "不好，兵器娘想御主人啦！",
+          "status": "连载中"
+        }
+      ]
+    },
+    {
+      "id": 776407,
+      "title": "我魔女，错把吸血鬼妹妹当充电宝",
+      "author": "RZYW",
+      "cohort": "reference",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": []
+    },
+    {
+      "id": 789087,
+      "title": "影尊小姐今天也在努力变强",
+      "author": "伟大的智慧之神幻羽月",
+      "cohort": "candidate",
+      "authorHistory": "unverified",
+      "otherBooksInSnapshot": []
+    }
+  ]
+}
