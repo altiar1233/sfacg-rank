@@ -1,12 +1,15 @@
 name: Novel monitor
 on:
   schedule:
-    - cron: '3,18,33,48 * * * *'
+    - cron: '3 * * * *'
+    - cron: '18,33,48 * * * *'
   workflow_dispatch:
   push:
     paths:
       - '.github/workflows/monitor.yml'
       - 'tools/monitor.mjs'
+      - 'tools/monitor-peers.mjs'
+      - 'tools/monitor-peers.json'
 permissions:
   contents: write
 concurrency:
@@ -15,7 +18,7 @@ concurrency:
 jobs:
   sample:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -23,6 +26,10 @@ jobs:
           node-version: '20'
       - name: Collect public novel statistics
         run: node tools/monitor.mjs
+      - name: Collect hourly peer cohort
+        if: github.event_name != 'schedule' || github.event.schedule == '3 * * * *'
+        continue-on-error: true
+        run: node tools/monitor-peers.mjs
       - name: Save history
         run: |
           git config user.name 'sf-novel-monitor'
