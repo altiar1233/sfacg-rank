@@ -11,12 +11,12 @@ name: rank
 on:
   schedule:
     # GitHub 的 cron 用 UTC，且高峰期会延迟几分钟到十几分钟，这是平台行为。
-    - cron: '7 * * * *'
+    - cron: '37 * * * *'
   workflow_dispatch:
 
 # 同一时间只跑一个，避免两次抓取互相覆盖数据。
 concurrency:
-  group: sfacg-rank
+  group: sfacg-rank-global
   cancel-in-progress: false
 
 permissions:
@@ -28,6 +28,8 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
 
       - uses: actions/setup-node@v4
         with:
@@ -55,5 +57,17 @@ jobs:
             echo "数据没有变化，不提交"
           else
             git commit -m "data: $(date -u '+%Y-%m-%d %H:%M UTC')"
-            git push
+            for attempt in 1 2 3 4 5; do
+              if git pull --rebase origin main && git push origin HEAD:main; then
+                exit 0
+              fi
+              if test -d .git/rebase-merge || test -d .git/rebase-apply; then
+                git rebase --abort
+                echo '::error::Rebase conflict; refusing to overwrite data'
+                exit 1
+              fi
+              sleep $((attempt * 3))
+            done
+            echo '::error::Could not save ranking after five attempts'
+            exit 1
           fi
