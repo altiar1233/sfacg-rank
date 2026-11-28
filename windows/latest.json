@@ -1,0 +1,27 @@
+{
+  "schema": "sfacg-rank-windows-v1",
+  "timeZone": "Asia/Shanghai",
+  "peerCount": 100,
+  "monitor": {
+    "rounds": 28,
+    "samples": 2008,
+    "latest": {
+      "path": "runs/2026-11-28/1800-monitor-35.ndjson",
+      "time": "2026-11-28T18:00:28.636+08:00",
+      "status": "success",
+      "expected": 101,
+      "sampled": 101
+    }
+  },
+  "scan": {
+    "rounds": 7,
+    "samples": 11106,
+    "latest": {
+      "path": "runs/2026-11-28/1700-scan-31.ndjson",
+      "time": "2026-11-28T17:12:15.005+08:00",
+      "status": "success",
+      "expected": 1586,
+      "sampled": 1586
+    }
+  }
+}
