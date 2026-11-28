@@ -1,8 +1,8 @@
 name: Novel monitor
 on:
   schedule:
-    - cron: '3 * * * *'
-    - cron: '18,33,48 * * * *'
+    - cron: '11 * * * *'
+    - cron: '26,41,56 * * * *'
   workflow_dispatch:
   push:
     paths:
@@ -13,23 +13,43 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: sfacg-rank
+  group: sfacg-novel-monitor
   cancel-in-progress: false
 jobs:
   sample:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
       - name: Collect public novel statistics
         run: node tools/monitor.mjs
       - name: Collect hourly peer cohort
-        if: github.event_name != 'schedule' || github.event.schedule == '3 * * * *'
+        if: github.event_name != 'schedule' || github.event.schedule == '11 * * * *'
         continue-on-error: true
         run: node tools/monitor-peers.mjs
+      - name: Measure observed sampling coverage
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs'
+          const rows = fs.readFileSync('docs/monitor/789330.ndjson','utf8').trim().split('\n').filter(Boolean).map(JSON.parse).sort((a,b)=>Date.parse(a.sampledAt)-Date.parse(b.sampledAt))
+          const now = Date.now(), from = Math.max(now-86400000,Date.parse(rows[0].sampledAt))
+          const recent = rows.filter(r=>Date.parse(r.sampledAt)>=from)
+          const gaps = []
+          for(let i=1;i<recent.length;i++){
+            const minutes = (Date.parse(recent[i].sampledAt)-Date.parse(recent[i-1].sampledAt))/60000
+            if(minutes>22.5) gaps.push({from:recent[i-1].sampledAt,to:recent[i].sampledAt,minutes:Math.round(minutes*10)/10})
+          }
+          const status = {generatedAt:new Date(now).toISOString(),latestSampleAt:rows.at(-1).sampledAt,nominalIntervalMinutes:15,windowStart:new Date(from).toISOString(),windowHours:Math.round((now-from)/36000)/100,samples:recent.length,gapsOver22_5Minutes:gaps,longestObservedGapMinutes:gaps.length?Math.max(...gaps.map(g=>g.minutes)):null,method:'Observed gaps only; does not identify GitHub scheduling failures, includes manual/push samples, no fabricated data.'}
+          fs.writeFileSync('docs/monitor/health.json',JSON.stringify(status,null,2)+'\n')
+          fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY,'## Sampling coverage\n- Samples in observed window: '+recent.length+'\n- Gaps over 22.5 minutes: '+gaps.length+'\n- Latest sample (UTC): '+status.latestSampleAt+'\n')
+          console.log(JSON.stringify(status,null,2))
+          if(gaps.length) console.warn('::warning::Observed sampling gaps; see health.json')
+          JS
       - name: Save history
         run: |
           git config user.name 'sf-novel-monitor'
@@ -37,5 +57,16 @@ jobs:
           git add docs/monitor
           if git diff --staged --quiet; then exit 0; fi
           git commit -m "monitor: $(date -u +%FT%TZ)"
-          git pull --rebase
-          git push
+          for attempt in 1 2 3 4 5; do
+            if git pull --rebase origin main && git push origin HEAD:main; then
+              exit 0
+            fi
+            if test -d .git/rebase-merge || test -d .git/rebase-apply; then
+              git rebase --abort
+              echo '::error::Rebase conflict; refusing to overwrite data'
+              exit 1
+            fi
+            sleep $((attempt * 3))
+          done
+          echo '::error::Could not save monitor history after five attempts'
+          exit 1
