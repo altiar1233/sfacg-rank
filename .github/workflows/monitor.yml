@@ -1,8 +1,7 @@
 name: Novel monitor
 on:
   schedule:
-    - cron: '11 * * * *'
-    - cron: '26,41,56 * * * *'
+    - cron: '11,26,41,56 * * * *'
   workflow_dispatch:
   push:
     paths:
@@ -28,8 +27,7 @@ jobs:
           node-version: '20'
       - name: Collect public novel statistics
         run: node tools/monitor.mjs
-      - name: Collect hourly peer cohort
-        if: github.event_name != 'schedule' || github.event.schedule == '11 * * * *'
+      - name: Collect peer cohort every run
         continue-on-error: true
         run: node tools/monitor-peers.mjs
       - name: Measure observed sampling coverage
