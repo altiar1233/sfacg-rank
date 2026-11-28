@@ -68,3 +68,4 @@ jobs:
           done
           echo '::error::Could not save monitor history after five attempts'
           exit 1
+# Manual sampling trigger
