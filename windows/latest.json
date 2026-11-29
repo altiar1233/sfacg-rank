@@ -14,14 +14,14 @@
     }
   },
   "scan": {
-    "rounds": 24,
-    "samples": 37729,
+    "rounds": 25,
+    "samples": 39254,
     "latest": {
-      "path": "runs/2026-11-29/2100-scan-115.ndjson",
-      "time": "2026-11-29T21:12:09.060+08:00",
+      "path": "runs/2026-11-29/2200-scan-120.ndjson",
+      "time": "2026-11-29T22:11:58.743+08:00",
       "status": "success",
-      "expected": 1561,
-      "sampled": 1561
+      "expected": 1525,
+      "sampled": 1525
     }
   }
 }
