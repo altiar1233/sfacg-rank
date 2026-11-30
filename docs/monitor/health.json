@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-11-30T15:19:55.575Z",
-  "latestSampleAt": "2026-11-30T15:18:30.336Z",
+  "generatedAt": "2026-11-30T15:21:40.967Z",
+  "latestSampleAt": "2026-11-30T15:20:13.455Z",
   "nominalIntervalMinutes": 15,
-  "windowStart": "2026-11-29T15:19:55.575Z",
+  "windowStart": "2026-11-29T15:21:40.967Z",
   "windowHours": 24,
-  "samples": 4,
+  "samples": 5,
   "gapsOver22_5Minutes": [
     {
       "from": "2026-11-29T20:59:46.698Z",
