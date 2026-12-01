@@ -1,27 +1,22 @@
 {
-  "generatedAt": "2026-11-30T15:21:40.967Z",
-  "latestSampleAt": "2026-11-30T15:20:13.455Z",
+  "generatedAt": "2026-12-01T02:44:49.313Z",
+  "latestSampleAt": "2026-12-01T02:43:26.801Z",
   "nominalIntervalMinutes": 15,
-  "windowStart": "2026-11-29T15:21:40.967Z",
+  "windowStart": "2026-11-30T02:44:49.313Z",
   "windowHours": 24,
-  "samples": 5,
+  "samples": 4,
   "gapsOver22_5Minutes": [
-    {
-      "from": "2026-11-29T20:59:46.698Z",
-      "to": "2026-11-30T02:40:47.682Z",
-      "minutes": 341
-    },
-    {
-      "from": "2026-11-30T02:40:47.682Z",
-      "to": "2026-11-30T12:20:36.997Z",
-      "minutes": 579.8
-    },
     {
       "from": "2026-11-30T12:20:36.997Z",
       "to": "2026-11-30T15:18:30.336Z",
       "minutes": 177.9
+    },
+    {
+      "from": "2026-11-30T15:20:13.455Z",
+      "to": "2026-12-01T02:43:26.801Z",
+      "minutes": 683.2
     }
   ],
-  "longestObservedGapMinutes": 579.8,
+  "longestObservedGapMinutes": 683.2,
   "method": "Observed gaps only; does not identify GitHub scheduling failures, includes manual/push samples, no fabricated data."
 }
