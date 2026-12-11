@@ -3,11 +3,11 @@
   "timeZone": "Asia/Shanghai",
   "peerCount": 100,
   "monitor": {
-    "rounds": 613,
-    "samples": 60933,
+    "rounds": 614,
+    "samples": 61034,
     "latest": {
-      "path": "runs/2026-12-11/1245-monitor-770.ndjson",
-      "time": "2026-12-11T12:45:28.564+08:00",
+      "path": "runs/2026-12-11/1300-monitor-771.ndjson",
+      "time": "2026-12-11T13:00:29.410+08:00",
       "status": "success",
       "expected": 101,
       "sampled": 101
