@@ -3,25 +3,25 @@
   "timeZone": "Asia/Shanghai",
   "peerCount": 100,
   "monitor": {
-    "rounds": 622,
-    "samples": 61842,
+    "rounds": 623,
+    "samples": 61943,
     "latest": {
-      "path": "runs/2026-12-11/1500-monitor-781.ndjson",
-      "time": "2026-12-11T15:00:31.155+08:00",
+      "path": "runs/2026-12-11/1515-monitor-783.ndjson",
+      "time": "2026-12-11T15:15:29.778+08:00",
       "status": "success",
       "expected": 101,
       "sampled": 101
     }
   },
   "scan": {
-    "rounds": 159,
-    "samples": 260929,
+    "rounds": 160,
+    "samples": 262626,
     "latest": {
-      "path": "runs/2026-12-11/1400-scan-777.ndjson",
-      "time": "2026-12-11T14:12:43.612+08:00",
+      "path": "runs/2026-12-11/1500-scan-782.ndjson",
+      "time": "2026-12-11T15:12:47.572+08:00",
       "status": "success",
-      "expected": 1696,
-      "sampled": 1696
+      "expected": 1697,
+      "sampled": 1697
     }
   }
 }
