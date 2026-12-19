@@ -1,12 +1,12 @@
 {
-  "batchStartedAt": "2026-12-19T02:38:38.546Z",
+  "batchStartedAt": "2026-12-19T08:33:52.057Z",
   "nominalIntervalMinutes": 15,
   "sampledThisRun": 20,
   "coverage": [
     {
       "id": 788142,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:38:40.083Z",
+      "latestSampleAt": "2026-12-19T08:33:53.396Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.5
@@ -14,7 +14,7 @@
     {
       "id": 788481,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:38:43.853Z",
+      "latestSampleAt": "2026-12-19T08:33:56.944Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.5
@@ -22,7 +22,7 @@
     {
       "id": 788814,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:38:47.593Z",
+      "latestSampleAt": "2026-12-19T08:34:00.574Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.5
@@ -30,7 +30,7 @@
     {
       "id": 789022,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:38:51.681Z",
+      "latestSampleAt": "2026-12-19T08:34:04.211Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.4
@@ -38,7 +38,7 @@
     {
       "id": 788850,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:38:55.426Z",
+      "latestSampleAt": "2026-12-19T08:34:08.701Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.4
@@ -46,7 +46,7 @@
     {
       "id": 788950,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:38:59.402Z",
+      "latestSampleAt": "2026-12-19T08:34:12.874Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.4
@@ -54,7 +54,7 @@
     {
       "id": 788292,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:39:03.153Z",
+      "latestSampleAt": "2026-12-19T08:34:16.832Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.4
@@ -62,7 +62,7 @@
     {
       "id": 788670,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:39:06.913Z",
+      "latestSampleAt": "2026-12-19T08:34:21.140Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.4
@@ -70,7 +70,7 @@
     {
       "id": 789291,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:39:10.669Z",
+      "latestSampleAt": "2026-12-19T08:34:25.163Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.4
@@ -78,7 +78,7 @@
     {
       "id": 787905,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:39:14.421Z",
+      "latestSampleAt": "2026-12-19T08:34:28.986Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.4
@@ -86,7 +86,7 @@
     {
       "id": 789546,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:39:18.166Z",
+      "latestSampleAt": "2026-12-19T08:34:32.805Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.4
@@ -94,7 +94,7 @@
     {
       "id": 789812,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:39:21.886Z",
+      "latestSampleAt": "2026-12-19T08:34:36.998Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.4
@@ -102,7 +102,7 @@
     {
       "id": 788718,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:39:25.634Z",
+      "latestSampleAt": "2026-12-19T08:34:41.215Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.3
@@ -110,7 +110,7 @@
     {
       "id": 788680,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:39:29.450Z",
+      "latestSampleAt": "2026-12-19T08:34:44.940Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.3
@@ -118,7 +118,7 @@
     {
       "id": 788897,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:39:33.208Z",
+      "latestSampleAt": "2026-12-19T08:34:49.057Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.3
@@ -126,7 +126,7 @@
     {
       "id": 788720,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:39:36.968Z",
+      "latestSampleAt": "2026-12-19T08:34:53.051Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.3
@@ -134,7 +134,7 @@
     {
       "id": 789162,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:39:40.711Z",
+      "latestSampleAt": "2026-12-19T08:34:56.953Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.3
@@ -142,7 +142,7 @@
     {
       "id": 787735,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:39:44.379Z",
+      "latestSampleAt": "2026-12-19T08:35:00.951Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.3
@@ -150,7 +150,7 @@
     {
       "id": 776407,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:39:48.135Z",
+      "latestSampleAt": "2026-12-19T08:35:04.956Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.3
@@ -158,7 +158,7 @@
     {
       "id": 789087,
       "sampledThisRun": true,
-      "latestSampleAt": "2026-12-19T02:39:51.885Z",
+      "latestSampleAt": "2026-12-19T08:35:08.956Z",
       "samples24h": 5,
       "gapsOver22_5Minutes": 4,
       "longestGapMinutes": 485.3
@@ -173,7 +173,7 @@
   ],
   "maxGapMinutes": 45,
   "endpointToleranceMinutes": 22.5,
-  "generatedAt": "2026-12-19T02:39:54.887Z",
+  "generatedAt": "2026-12-19T08:35:11.958Z",
   "historyDays": 100,
   "analysisDays": 14,
   "timezone": "Asia/Shanghai",
@@ -187,7 +187,7 @@
       "cohort": "candidate",
       "authorHistory": "unverified",
       "otherBooksInSnapshot": [],
-      "sampledAt": "2026-12-19T02:38:40.083Z",
+      "sampledAt": "2026-12-19T08:33:53.396Z",
       "collect": 126,
       "popularity": 6307,
       "words": 52748,
@@ -200,9 +200,9 @@
       "cohort": "candidate",
       "authorHistory": "unverified",
       "otherBooksInSnapshot": [],
-      "sampledAt": "2026-12-19T02:38:43.853Z",
+      "sampledAt": "2026-12-19T08:33:56.944Z",
       "collect": 215,
-      "popularity": 14666,
+      "popularity": 14691,
       "words": 111145,
       "lastUpdated": "2026/12/18 23:41:48"
     },
@@ -213,7 +213,7 @@
       "cohort": "candidate",
       "authorHistory": "unverified",
       "otherBooksInSnapshot": [],
-      "sampledAt": "2026-12-19T02:38:47.593Z",
+      "sampledAt": "2026-12-19T08:34:00.574Z",
       "collect": 82,
       "popularity": 4174,
       "words": 94286,
@@ -226,7 +226,7 @@
       "cohort": "candidate",
       "authorHistory": "unverified",
       "otherBooksInSnapshot": [],
-      "sampledAt": "2026-12-19T02:38:51.681Z",
+      "sampledAt": "2026-12-19T08:34:04.211Z",
       "collect": 45,
       "popularity": 2150,
       "words": 75666,
@@ -239,9 +239,9 @@
       "cohort": "candidate",
       "authorHistory": "unverified",
       "otherBooksInSnapshot": [],
-      "sampledAt": "2026-12-19T02:38:55.426Z",
+      "sampledAt": "2026-12-19T08:34:08.701Z",
       "collect": 32,
-      "popularity": 1465,
+      "popularity": 1466,
       "words": 50276,
       "lastUpdated": "2026/11/28 22:01:44"
     },
@@ -252,7 +252,7 @@
       "cohort": "candidate",
       "authorHistory": "unverified",
       "otherBooksInSnapshot": [],
-      "sampledAt": "2026-12-19T02:38:59.402Z",
+      "sampledAt": "2026-12-19T08:34:12.874Z",
       "collect": 29,
       "popularity": 1672,
       "words": 78110,
@@ -271,7 +271,7 @@
           "status": "连载中"
         }
       ],
-      "sampledAt": "2026-12-19T02:39:03.153Z",
+      "sampledAt": "2026-12-19T08:34:16.832Z",
       "collect": 20,
       "popularity": 1065,
       "words": 53398,
@@ -290,9 +290,9 @@
           "status": "连载中"
         }
       ],
-      "sampledAt": "2026-12-19T02:39:06.913Z",
+      "sampledAt": "2026-12-19T08:34:21.140Z",
       "collect": 95,
-      "popularity": 4003,
+      "popularity": 4018,
       "words": 65423,
       "lastUpdated": "2026/12/18 23:39:17"
     },
@@ -309,9 +309,9 @@
           "status": "连载中"
         }
       ],
-      "sampledAt": "2026-12-19T02:39:10.669Z",
-      "collect": 224,
-      "popularity": 12918,
+      "sampledAt": "2026-12-19T08:34:25.163Z",
+      "collect": 225,
+      "popularity": 12938,
       "words": 125373,
       "lastUpdated": "2026/12/17 2:30:09"
     },
@@ -322,7 +322,7 @@
       "cohort": "candidate",
       "authorHistory": "unverified",
       "otherBooksInSnapshot": [],
-      "sampledAt": "2026-12-19T02:39:14.421Z",
+      "sampledAt": "2026-12-19T08:34:28.986Z",
       "collect": 63,
       "popularity": 2173,
       "words": 66619,
@@ -335,7 +335,7 @@
       "cohort": "candidate",
       "authorHistory": "unverified",
       "otherBooksInSnapshot": [],
-      "sampledAt": "2026-12-19T02:39:18.166Z",
+      "sampledAt": "2026-12-19T08:34:32.805Z",
       "collect": 5,
       "popularity": 367,
       "words": 48741,
@@ -348,7 +348,7 @@
       "cohort": "candidate",
       "authorHistory": "unverified",
       "otherBooksInSnapshot": [],
-      "sampledAt": "2026-12-19T02:39:21.886Z",
+      "sampledAt": "2026-12-19T08:34:36.998Z",
       "collect": 3,
       "popularity": 75,
       "words": 65116,
@@ -361,7 +361,7 @@
       "cohort": "candidate",
       "authorHistory": "unverified",
       "otherBooksInSnapshot": [],
-      "sampledAt": "2026-12-19T02:39:25.634Z",
+      "sampledAt": "2026-12-19T08:34:41.215Z",
       "collect": 44,
       "popularity": 2391,
       "words": 46082,
@@ -374,9 +374,9 @@
       "cohort": "candidate",
       "authorHistory": "unverified",
       "otherBooksInSnapshot": [],
-      "sampledAt": "2026-12-19T02:39:29.450Z",
-      "collect": 232,
-      "popularity": 11549,
+      "sampledAt": "2026-12-19T08:34:44.940Z",
+      "collect": 234,
+      "popularity": 11582,
       "words": 84924,
       "lastUpdated": "2026/12/18 23:33:39"
     },
@@ -387,10 +387,10 @@
       "cohort": "candidate",
       "authorHistory": "unverified",
       "otherBooksInSnapshot": [],
-      "sampledAt": "2026-12-19T02:39:33.208Z",
+      "sampledAt": "2026-12-19T08:34:49.057Z",
       "collect": 112,
-      "popularity": 6011,
-      "words": 131675,
+      "popularity": 6021,
+      "words": 131750,
       "lastUpdated": "2026/12/18 20:16:09"
     },
     {
@@ -400,11 +400,11 @@
       "cohort": "candidate",
       "authorHistory": "unverified",
       "otherBooksInSnapshot": [],
-      "sampledAt": "2026-12-19T02:39:36.968Z",
-      "collect": 1091,
-      "popularity": 57817,
-      "words": 114086,
-      "lastUpdated": "2026/12/18 13:17:16"
+      "sampledAt": "2026-12-19T08:34:53.051Z",
+      "collect": 1100,
+      "popularity": 58222,
+      "words": 116180,
+      "lastUpdated": "2026/12/19 12:43:04"
     },
     {
       "id": 789162,
@@ -413,11 +413,11 @@
       "cohort": "reference",
       "authorHistory": "prior_popular_work_reported",
       "otherBooksInSnapshot": [],
-      "sampledAt": "2026-12-19T02:39:40.711Z",
-      "collect": 3795,
-      "popularity": 233807,
-      "words": 145613,
-      "lastUpdated": "2026/12/19 0:00:30"
+      "sampledAt": "2026-12-19T08:34:56.953Z",
+      "collect": 3907,
+      "popularity": 238350,
+      "words": 147686,
+      "lastUpdated": "2026/12/19 15:38:54"
     },
     {
       "id": 787735,
@@ -432,9 +432,9 @@
           "status": "连载中"
         }
       ],
-      "sampledAt": "2026-12-19T02:39:44.379Z",
+      "sampledAt": "2026-12-19T08:35:00.951Z",
       "collect": 320,
-      "popularity": 15614,
+      "popularity": 15665,
       "words": 73783,
       "lastUpdated": "2026/12/19 4:36:26"
     },
@@ -445,7 +445,7 @@
       "cohort": "reference",
       "authorHistory": "unverified",
       "otherBooksInSnapshot": [],
-      "sampledAt": "2026-12-19T02:39:48.135Z",
+      "sampledAt": "2026-12-19T08:35:04.956Z",
       "collect": 98,
       "popularity": 5623,
       "words": 67536,
@@ -458,7 +458,7 @@
       "cohort": "candidate",
       "authorHistory": "unverified",
       "otherBooksInSnapshot": [],
-      "sampledAt": "2026-12-19T02:39:51.885Z",
+      "sampledAt": "2026-12-19T08:35:08.956Z",
       "collect": 26,
       "popularity": 2056,
       "words": 77773,
