@@ -1,16 +1,11 @@
 {
-  "generatedAt": "2026-12-25T23:55:16.437Z",
-  "latestSampleAt": "2026-12-25T23:53:57.956Z",
+  "generatedAt": "2026-12-26T03:55:24.110Z",
+  "latestSampleAt": "2026-12-26T03:53:59.788Z",
   "nominalIntervalMinutes": 15,
-  "windowStart": "2026-12-24T23:55:16.437Z",
+  "windowStart": "2026-12-25T03:55:24.110Z",
   "windowHours": 24,
   "samples": 5,
   "gapsOver22_5Minutes": [
-    {
-      "from": "2026-12-25T00:24:34.680Z",
-      "to": "2026-12-25T06:40:17.203Z",
-      "minutes": 375.7
-    },
     {
       "from": "2026-12-25T06:40:17.203Z",
       "to": "2026-12-25T14:18:04.755Z",
@@ -25,6 +20,11 @@
       "from": "2026-12-25T19:57:42.620Z",
       "to": "2026-12-25T23:53:57.956Z",
       "minutes": 236.3
+    },
+    {
+      "from": "2026-12-25T23:53:57.956Z",
+      "to": "2026-12-26T03:53:59.788Z",
+      "minutes": 240
     }
   ],
   "longestObservedGapMinutes": 457.8,
